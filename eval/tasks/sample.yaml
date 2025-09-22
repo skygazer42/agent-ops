@@ -1,0 +1,7 @@
+tasks:
+  - id: math-1
+    prompt: "计算 12*7+5"
+    expect_contains: "89"
+  - id: search-1
+    prompt: "介绍一下 agent-ops 的关注点"
+    expect_contains: "可观测性"
