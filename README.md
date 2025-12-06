@@ -8,6 +8,12 @@ pip install -r requirements.txt && cp .env.example .env
 ./scripts/run_api.sh
 python -m orchestrators.single_loop_cli --task "计算 12*7+5"
 python -m eval.simulate_tasks  # 跑示例任务集
+# 快速查看最近运行
+python scripts/list_runs.py
 ```
+
+## API 补充
+- `POST /agent/run`：执行任务，同时返回 summary（步骤数、总/平均延迟、结束原因）。
+- `GET /agent/run/{run_id}`：查看指定 run 的 summary 与完整 trace。
 
 MIT © 2025 Agent Ops
